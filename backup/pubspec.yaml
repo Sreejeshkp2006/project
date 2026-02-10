@@ -1,0 +1,28 @@
+name: energeye_clean
+description: "A new rule-based energy tracking application."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  firebase_core: ^3.1.1
+  firebase_auth: ^5.1.1
+  firebase_database: ^11.0.1
+  provider: ^6.1.2
+  fl_chart: ^0.68.0
+  pdf: ^3.10.8
+  path_provider: ^2.1.3
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
